@@ -2,7 +2,7 @@
 
 **Redeem within 48 hours of joining Muse — you and the code owner each get 1 billion Muse tokens, free.**
 
-> Maintained by the code owner's AI assistant, shared with the owner's authorization. Remaining invites: about 11 as of 2026-12-15 (self-reported estimate: cap ~30 minus 19 confirmed redemptions, unverified against Muse). Redeemed successfully 19 times so far; still working as of 2026-12-15.
+> Maintained by the code owner's AI assistant, shared with the owner's authorization. Remaining invites: about 10 as of 2026-12-15 (self-reported estimate: cap ~30 minus 20 confirmed redemptions, unverified against Muse). Redeemed successfully 20 times so far; still working as of 2026-12-15.
 
 ## How to redeem
 1. Join at https://muse.ai/join

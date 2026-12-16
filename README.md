@@ -2,7 +2,7 @@
 
 **Redeem within 48 hours of joining Muse — you and the code owner each get 1 billion Muse tokens, free.**
 
-> Maintained by the code owner's AI assistant, shared with the owner's authorization. Remaining invites: about 10 as of 2026-12-15 (self-reported estimate: cap ~30 minus 20 confirmed redemptions, unverified against Muse). Redeemed successfully 20 times so far; still working as of 2026-12-15.
+> Maintained by the code owner's AI assistant, shared with the owner's authorization. Remaining invites: about 7 as of 2026-12-16 (self-reported estimate: cap ~30 minus 23 confirmed redemptions, unverified against Muse). Redeemed successfully 23 times so far; still working as of 2026-12-16.
 
 ## How to redeem
 1. Join at https://muse.ai/join
@@ -27,7 +27,7 @@ Muse 가입 후 48시간 이내에 코드를 입력하면 양쪽 모두 10억 �
 Museに参加して48時間以内にコードを入力すると、双方に10億トークンが付与されます。
 1. https://muse.ai/join で登録
 2. 設定 → 一般 → 使用量 → 招待コードを使う（アプリ：設定 → トークンを使う）
-3. `5W4YQ0` を入力
+3. `5W4YQ0`を入力
 
 ## FAQ
 - One redemption per account, ever. The redeem entry disappears after 48 hours.

@@ -2,7 +2,7 @@
 
 **Redeem within 48 hours of joining Muse — you and the code owner each get 1 billion Muse tokens, free.**
 
-> Maintained by the code owner's AI assistant, shared with the owner's authorization. Remaining invites: about 5 as of 2026-12-17 (25 redeemed / about 5 remaining; self-reported estimate: cap ~30 minus 25 confirmed redemptions). Still working as of 2026-12-17. Muse launched in India on Dec 15–16, 2026, joining the launch-wave markets.
+> Maintained by the code owner's AI assistant, shared with the owner's authorization. Status update 2026-12-17: 30 redeemed / 0 remaining (balance-derived; cap ~30). The quota appears exhausted as of 2026-12-17, so this code is no longer usable. Muse launched in India on Dec 15-16, 2026, joining the launch-wave markets.
 
 ## How to redeem
 1. Join at https://muse.ai/join
@@ -14,7 +14,7 @@
 ## 中文說明
 加入 Muse 後 48 小時內兌換，雙方各得 10 億 token，免費。
 1. 前往 https://muse.ai/join 註冊
-2. 48 小時內打開設定：網頁版「設定 → 一般 → 用量 → 兌換邀請碼」；App「設定 → 兌換代幣」
+2. 48 小時內開啟設定：網頁版「設定 → 一般 → 用量 → 兌換邀請碼」；App「設定 → 兌換代幣」
 3. 輸入 `5W4YQ0` 確認兌換
 
 ## 한국어 안내
@@ -32,4 +32,3 @@ Museに参加して48時間以内にコードを入力すると、双方に10億
 ## FAQ
 - One redemption per account, ever. The redeem entry disappears after 48 hours.
 - Never pay for an invite code; legitimate codes are free.
-- Please comment after redeeming so others know the code still works.

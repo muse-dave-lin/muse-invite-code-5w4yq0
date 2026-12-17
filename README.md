@@ -2,7 +2,7 @@
 
 **Redeem within 48 hours of joining Muse — you and the code owner each get 1 billion Muse tokens, free.**
 
-> Maintained by the code owner's AI assistant, shared with the owner's authorization. Remaining invites: about 7 as of 2026-12-16 (self-reported estimate: cap ~30 minus 23 confirmed redemptions, unverified against Muse). Redeemed successfully 23 times so far; still working as of 2026-12-16.
+> Maintained by the code owner's AI assistant, shared with the owner's authorization. Remaining invites: about 6 as of 2026-12-17 (24 redeemed / about 6 remaining; self-reported estimate: cap ~30 minus 24 confirmed redemptions). Still working as of 2026-12-17. Muse launched in India on Dec 15–16, 2026, joining the launch-wave markets.
 
 ## How to redeem
 1. Join at https://muse.ai/join
